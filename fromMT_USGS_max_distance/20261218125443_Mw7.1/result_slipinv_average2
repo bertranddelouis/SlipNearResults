@@ -1,0 +1,32 @@
+ ********************************************
+  Plane 2: strike   dip    rake
+   151.2    36.3    -8.5
+ ********************************************
+
+RMS average model =   0.417
+
+
+Hypocentral depth used:  80.0 km
+
+Mw from slip inversion:  6.91
+
+Maximum slip:    1.36      m
+
+Depth of top of rupture model:   44.8 km
+
+Epicenter used (lat,long):   44.061  147.558
+
+ strike dip rake of the other nodal plane:
+  248.0   85.0 -126.0
+
+
+
+
+ Event directory:
+ /home/delouis/SLIPNEAR_global_trig_USGS/SLIPNEAR/20261218125443_depth1/plan2_3_hypo_down/averagesol
+
+ Date of computation:
+ ven. 18 déc. 2026 14:31:32 CET
+
+ Method used: SLIPNEAR 
+
